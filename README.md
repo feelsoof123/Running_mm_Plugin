@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="Screenshot.png" alt="Running MM Plugin Banner" width="100%">
+</p>
+
+<h1 align="center">🏗️ Running MM – AutoCAD Plugin</h1>
+
+<p align="center">
+  A Powerful Running Length Calculator for AutoCAD
+</p>
 # 🏗️ Running MM – Professional AutoCAD Plugin
 
 **A Powerful Running Length Calculator for AutoCAD**
